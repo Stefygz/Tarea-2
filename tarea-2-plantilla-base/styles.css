@@ -1,0 +1,89 @@
+.caja
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", Arial, sans-serif;
+    background: #f4f6fc;
+    color: #2c2c2c;
+}
+
+/* --- PRIMER CUADRO --- */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #4b3ce1, #5c7bff);
+    color: white;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin: 0;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 18px;
+    object-fit: cover;
+    border: 4px solid rgba(255,255,255,0.7);
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    font-size: 12px;
+    margin-top: 5px;
+    text-transform: uppercase;
+    font-weight: 200PX;
+}
+
+
+/* --- ACERCA DE MI --- */
+section {
+    background: white;
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    border-radius: 14px;
+    border: 2px solid #e4e6f1;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+section h2 {
+    color: #3958e8;
+    margin-top: 0;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #dde1fa;
+    padding-bottom: 7px;
+    font-size: 1.4rem;
+}
+
+/* --- LISTAS --- */
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* --- LINKS --- */
+a {
+    color: #3958e8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+/* --- FOOTER --- */
+footer {
+    background: #1f2937;
+    text-align: center;
+    padding: 25px;
+    color: white;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
